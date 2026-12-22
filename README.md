@@ -2,6 +2,8 @@
 
 Prototipo didattico: a partire da un form, il workflow propone una bozza di architettura AWS per un'azienda inventata e ne stima il costo mensile in un report HTML.
 
+![Workflow](workflow.png)
+
 ## Come funziona
 
 1. Form n8n con i requisiti (utenti, dati, budget, alta disponibilità).
